@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile.svg" width="100%" alt="Rishabh Shukla: web app builder. 107 GitHub contributions in the last year." />
+  <img src="./profile-v2.svg" width="100%" alt="Rishabh Shukla: web app builder. 107 GitHub contributions in the last year." />
 </p>
 
 <p align="center">
