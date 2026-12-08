@@ -1,8 +1,8 @@
 # Hi, I'm Rishabh Shukla 👋
 
-I build web apps with Next.js, TypeScript, Supabase and Claude, then grow them with Meta Ads. Based in Lucknow, India.
+I build web apps with Next.js, TypeScript, Supabase and Claude, then grow them with Meta Ads.
 
-[Portfolio](https://rishabh18795-rgb.github.io/rishabh-shukla-portfolio/) · [MechServi](https://mechservi.in)
+[Portfolio](https://emrishabh.github.io/rishabh-shukla-portfolio/) · [MechServi](https://mechservi.in)
 
 ## Tech stack
 
@@ -20,13 +20,15 @@ I build web apps with Next.js, TypeScript, Supabase and Claude, then grow them w
 
 | Project | What it does | Links |
 |---|---|---|
-| **Hasiru Nidhi** | Nature stays marketplace with traveller, host and admin dashboards and double-booking protection | [Live](https://hasiru-nidhi.vercel.app) · [Code](https://github.com/rishabh18795-rgb/hasiru-nidhi-website-2) |
-| **BlooCube** (team project) | Creator and brand marketplace with campaign bidding and a mock escrow flow | [Live](https://bloocube-platform.vercel.app) · [Code](https://github.com/rishabh18795-rgb/BlooCube) |
-| **SetoraHome** | Home services website for Varanasi that turns visits into WhatsApp enquiries | [Preview](https://setorahome-website.vercel.app) · [Code](https://github.com/rishabh18795-rgb/setorahome-website) |
+| **Hasiru Nidhi** | Nature stays marketplace with traveller, host and admin dashboards and double-booking protection | [Live](https://hasiru-nidhi.vercel.app) · [Code](https://github.com/emrishabh/hasiru-nidhi-website-2) |
+| **BlooCube** (team project) | Creator and brand marketplace with campaign bidding and a mock escrow flow | [Live](https://bloocube-platform.vercel.app) · [Code](https://github.com/emrishabh/BlooCube) |
+| **MechServi** | Vehicle care marketplace that links vehicle owners with garages and service partners | [Live](https://mechservi.in) |
 
 ## GitHub stats
 
 <p>
-  <img height="165" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rishabh18795-rgb&theme=default" />
-  <img height="165" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rishabh18795-rgb&theme=default" />
+  <img height="165" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=emrishabh&theme=default" />
+  <img height="165" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=emrishabh&theme=default" />
+</p>p>
+
 </p>
