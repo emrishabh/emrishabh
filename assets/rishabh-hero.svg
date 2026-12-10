@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Rishabh Shukla: founder, web app builder and growth operator"><defs>
+<linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10070C"/><stop offset=".55" stop-color="#190B12"/><stop offset="1" stop-color="#451126"/></linearGradient>
+<radialGradient id="hglow"><stop offset="0" stop-color="#701A3D" stop-opacity=".85"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/></radialGradient>
+<linearGradient id="hline" x1="0" x2="1"><stop offset="0" stop-color="#C77B9B" stop-opacity="0"/><stop offset=".5" stop-color="#E5B5C7"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></linearGradient>
+<clipPath id="hclip"><rect width="1200" height="420" rx="22"/></clipPath></defs>
+<g clip-path="url(#hclip)">
+<rect width="1200" height="420" fill="url(#hbg)"/>
+<g stroke="#C77B9B" stroke-opacity=".08" fill="none"><path d="M0 0V420"/><path d="M40 0V420"/><path d="M80 0V420"/><path d="M120 0V420"/><path d="M160 0V420"/><path d="M200 0V420"/><path d="M240 0V420"/><path d="M280 0V420"/><path d="M320 0V420"/><path d="M360 0V420"/><path d="M400 0V420"/><path d="M440 0V420"/><path d="M480 0V420"/><path d="M520 0V420"/><path d="M560 0V420"/><path d="M600 0V420"/><path d="M640 0V420"/><path d="M680 0V420"/><path d="M720 0V420"/><path d="M760 0V420"/><path d="M800 0V420"/><path d="M840 0V420"/><path d="M880 0V420"/><path d="M920 0V420"/><path d="M960 0V420"/><path d="M1000 0V420"/><path d="M1040 0V420"/><path d="M1080 0V420"/><path d="M1120 0V420"/><path d="M1160 0V420"/><path d="M1200 0V420"/><path d="M0 0H1200"/><path d="M0 40H1200"/><path d="M0 80H1200"/><path d="M0 120H1200"/><path d="M0 160H1200"/><path d="M0 200H1200"/><path d="M0 240H1200"/><path d="M0 280H1200"/><path d="M0 320H1200"/><path d="M0 360H1200"/><path d="M0 400H1200"/></g>
+<ellipse cx="260" cy="90" rx="420" ry="260" fill="url(#hglow)" opacity=".7"><animate attributeName="cx" values="260;760;260" dur="16s" repeatCount="indefinite"/></ellipse>
+<g transform="translate(985 200)" fill="none" stroke="#C77B9B">
+<circle r="58" stroke-opacity=".55"/><circle r="105" stroke-opacity=".3" stroke-dasharray="3 9"/><circle r="152" stroke-opacity=".16"/>
+<circle r="14" fill="#E5B5C7" stroke="none"/>
+<g><circle cx="58" r="6" fill="#F8F0F3" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></g>
+<g><circle cx="-105" r="5" fill="#C77B9B" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="15s" repeatCount="indefinite"/></g>
+<g><circle cy="152" r="4" fill="#E5B5C7" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></g>
+</g>
+<path d="M-10 372 C 160 372 190 330 330 346 S 560 400 720 352 S 900 300 1210 336" fill="none" stroke="#C77B9B" stroke-opacity=".6" stroke-width="2" stroke-dasharray="1400" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="1400;0;0" keyTimes="0;.45;1" dur="9s" repeatCount="indefinite"/></path>
+<text x="72" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" letter-spacing="5" fill="#C77B9B">LUCKNOW, INDIA  •  @PROMPT2BUILD</text>
+<text x="68" y="190" font-family="Georgia,'Times New Roman',serif" font-size="84" fill="#F8F0F3">Rishabh Shukla</text>
+<rect x="72" y="214" width="560" height="3" fill="url(#hline)"><animate attributeName="opacity" values=".45;1;.45" dur="4s" repeatCount="indefinite"/></rect>
+<text x="72" y="262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#E5B5C7">Founder · Web App Builder · Growth Operator</text>
+<text x="72" y="302" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#F8F0F3" fill-opacity=".72">Building websites, apps and automations with Claude. Prompts → real projects.</text>
+</g></svg>

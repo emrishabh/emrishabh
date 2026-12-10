@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Prompt it. Build it. Ship it."><defs><linearGradient id="fline" x1="0" x2="1"><stop offset="0" stop-color="#451126" stop-opacity="0"/><stop offset=".5" stop-color="#C77B9B"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="110" rx="18" fill="#10070C"/>
+<rect x="200" y="34" width="800" height="2" fill="url(#fline)"/>
+<circle cx="600" cy="35" r="4" fill="#E5B5C7"><animate attributeName="cx" values="240;960;240" dur="8s" repeatCount="indefinite"/></circle>
+<text x="600" y="76" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="21" fill="#E5B5C7">Prompt it. Build it. Ship it.</text></svg>
