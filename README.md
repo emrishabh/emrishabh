@@ -9,9 +9,9 @@
   <a href="https://mechservi.in"><b>MechServi</b></a>
 </p>
 
-## About
-
-I'm the founder of **MechServi**, a vehicle-care business in Lucknow, with a mechanical engineering background. I build websites, apps and automations with Claude, and I run the growth side too: ads, tracking, WhatsApp and CRM.
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="About: founder of MechServi in Lucknow. I build websites, apps and automations with Claude, and run growth: ads, tracking, WhatsApp and CRM." />
+</p>
 
 <p align="center">
   <img src="./assets/highlights.svg" width="100%" alt="Highlights: founder of MechServi, technology lead at BlooCube, trainer at Meta Classes" />
@@ -33,8 +33,6 @@ I'm the founder of **MechServi**, a vehicle-care business in Lucknow, with a mec
 <p align="center">
   <img src="./assets/skills.svg" width="100%" alt="Skills by area" />
 </p>
-
-## Activity
 
 <p align="center">
   <img src="./assets/contributions.svg" width="100%" alt="My GitHub contributions in the last year" />
